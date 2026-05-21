@@ -1,0 +1,8 @@
+{
+  "name": "Remix: FridgeStand Pro",
+  "description": "Premium eCommerce website for durable, load-bearing fridge and washing machine stands with WhatsApp checkout, email notifications, and an bilingual order tracking system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

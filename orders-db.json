@@ -1,0 +1,282 @@
+[
+  {
+    "id": "FPS-2026-1001",
+    "customerName": "Zeeshan Khan",
+    "phoneNumber": "03001234567",
+    "email": "zeeshan@example.com",
+    "address": "House 24B, Phase 5, DHA",
+    "city": "Karachi",
+    "productName": "FridgeStand Pro - Premium Adjustable Roller Stand",
+    "quantity": 1,
+    "totalPrice": 3749,
+    "message": "Please deliver in evening hours.",
+    "createdAt": "2026-05-19T14:30:00.000Z",
+    "shippingStatus": "processing",
+    "dispatchDate": "2026-05-22",
+    "estimatedDeliveryDate": "2026-05-24",
+    "stages": [
+      {
+        "status": "confirmed",
+        "label": {
+          "en": "Order Confirmed",
+          "ur": "آرڈر کنفرم کر دیا گیا"
+        },
+        "description": {
+          "en": "Order received and verified by customer service.",
+          "ur": "آرڈر موصول ہو چکا ہے اور کسٹمر کیئر ڈیسک نے اس کی تصدیق کر دی ہے۔"
+        },
+        "isCompleted": true,
+        "timestamp": "2026-05-19 15:10"
+      },
+      {
+        "status": "processing",
+        "label": {
+          "en": "Processing",
+          "ur": "تیاری کا عمل جاری"
+        },
+        "description": {
+          "en": "Preparing the adjustable steel tubes and stabilizers.",
+          "ur": "ہم آپ کی پروڈکٹ کے پائپوں کو فریج کے باقاعدہ سائز کے مطابق ایڈجسٹ کر رہے ہیں۔"
+        },
+        "isCompleted": true,
+        "timestamp": "2026-05-20 10:15"
+      },
+      {
+        "status": "packed",
+        "label": {
+          "en": "Packed & Secure",
+          "ur": "آرڈر پیک کر دیا گیا ہے"
+        },
+        "description": {
+          "en": "Boxed with heavy bubble wrap and lock accessories.",
+          "ur": "کارنر گریپرز اور پائپوں کو مضبوط ڈبے میں ببل ریپ کے ساتھ پیک کر دیا گیا ہے۔"
+        },
+        "isCompleted": false
+      },
+      {
+        "status": "shipped",
+        "label": {
+          "en": "Shipped (In Transit)",
+          "ur": "روانہ کر دیا گیا (ان ٹرانزٹ)"
+        },
+        "description": {
+          "en": "Dispatched via Leopard Courier.",
+          "ur": "لیپرڈز یا ٹی سی ایس کوریئر کے ذریعے کیش آن ڈیلیوری رسید کے ساتھ روانہ کر دیا گیا ہے۔"
+        },
+        "isCompleted": false
+      },
+      {
+        "status": "out_for_delivery",
+        "label": {
+          "en": "Out for Delivery",
+          "ur": "ڈیلیوری رائیڈر کے پاس ہے"
+        },
+        "description": {
+          "en": "Rider is heading to your neighborhood.",
+          "ur": "کھپت آپ کے قریبی کوریئر برانچ تک پہنچ چکی ہے اور رائیڈر ڈیلیوری کے لیے نکل چکا ہے۔"
+        },
+        "isCompleted": false
+      },
+      {
+        "status": "delivered",
+        "label": {
+          "en": "Delivered",
+          "ur": "کسٹمر کو ڈیلیور ہو گیا"
+        },
+        "description": {
+          "en": "Cash on delivery received successfully.",
+          "ur": "پیکج کسٹمر کو دے کر رقم وصول کر لی گئی ہے۔ فریج سٹینڈ پرو منتخب کرنے کا بے حد شکریہ!"
+        },
+        "isCompleted": false
+      }
+    ]
+  },
+  {
+    "id": "FPS-2026-1002",
+    "customerName": "Sana Chaudhry",
+    "phoneNumber": "03219876543",
+    "email": "sana.chaudhry@gmail.com",
+    "address": "Flat 4, Ghalib Heights, Gulberg III",
+    "city": "Lahore",
+    "productName": "Universal Anti-Vibration Washing Machine & Stand",
+    "quantity": 1,
+    "totalPrice": 4249,
+    "createdAt": "2026-05-18T09:00:00.000Z",
+    "shippingStatus": "shipped",
+    "dispatchDate": "2026-05-20",
+    "estimatedDeliveryDate": "2026-05-22",
+    "stages": [
+      {
+        "status": "confirmed",
+        "label": {
+          "en": "Order Confirmed",
+          "ur": "آرڈر کنفرم کر دیا گیا"
+        },
+        "description": {
+          "en": "Order received and verified by customer service.",
+          "ur": "آرڈر موصول ہو چکا ہے اور کسٹمر کیئر ڈیسک نے اس کی تصدیق کر دی ہے۔"
+        },
+        "isCompleted": true,
+        "timestamp": "2026-05-18 11:30"
+      },
+      {
+        "status": "processing",
+        "label": {
+          "en": "Processing",
+          "ur": "تیاری کا عمل جاری"
+        },
+        "description": {
+          "en": "Preparing the adjustable steel tubes and stabilizers.",
+          "ur": "ہم آپ کی پروڈکٹ کے پائپوں کو فریج کے باقاعدہ سائز کے مطابق ایڈجسٹ کر رہے ہیں۔"
+        },
+        "isCompleted": true,
+        "timestamp": "2026-05-18 16:15"
+      },
+      {
+        "status": "packed",
+        "label": {
+          "en": "Packed & Secure",
+          "ur": "آرڈر پیک کر دیا گیا ہے"
+        },
+        "description": {
+          "en": "Boxed with heavy bubble wrap and lock accessories.",
+          "ur": "کارنر گریپرز اور پائپوں کو مضبوط ڈبے میں ببل ریپ کے ساتھ پیک کر دیا گیا ہے۔"
+        },
+        "isCompleted": true,
+        "timestamp": "2026-05-19 14:00"
+      },
+      {
+        "status": "shipped",
+        "label": {
+          "en": "Shipped (In Transit)",
+          "ur": "روانہ کر دیا گیا (ان ٹرانزٹ)"
+        },
+        "description": {
+          "en": "Dispatched via TCS Courier. Tracking URL updated.",
+          "ur": "لیپرڈز یا ٹی سی ایس کوریئر کے ذریعے کیش آن ڈیلیوری رسید کے ساتھ روانہ کر دیا گیا ہے۔"
+        },
+        "isCompleted": true,
+        "timestamp": "2026-05-20 09:30"
+      },
+      {
+        "status": "out_for_delivery",
+        "label": {
+          "en": "Out for Delivery",
+          "ur": "ڈیلیوری رائیڈر کے پاس ہے"
+        },
+        "description": {
+          "en": "Rider is heading to your neighborhood.",
+          "ur": "کھپت آپ کے قریبی کوریئر برانچ تک پہنچ چکی ہے اور رائیڈر ڈیلیوری کے لیے نکل چکا ہے۔"
+        },
+        "isCompleted": false
+      },
+      {
+        "status": "delivered",
+        "label": {
+          "en": "Delivered",
+          "ur": "کسٹمر کو ڈیلیور ہو گیا"
+        },
+        "description": {
+          "en": "Cash on delivery received successfully.",
+          "ur": "پیکج کسٹمر کو دے کر رقم وصول کر لی گئی ہے۔ فریج سٹینڈ پرو منتخب کرنے کا بے حد شکریہ!"
+        },
+        "isCompleted": false
+      }
+    ]
+  },
+  {
+    "id": "FPS-2026-1003",
+    "customerName": "Muhammad Noman Khan",
+    "phoneNumber": "03334824822",
+    "email": "muhammadnomankhan482@gmail.com",
+    "address": "House 12, Street 7, G-11/2",
+    "city": "Islamabad",
+    "productName": "FridgeStand Pro - Super-Load Heavy Duty Multi-functional Base",
+    "quantity": 2,
+    "totalPrice": 8998,
+    "createdAt": "2026-05-17T08:00:00.000Z",
+    "shippingStatus": "delivered",
+    "dispatchDate": "2026-05-18",
+    "estimatedDeliveryDate": "2026-05-20",
+    "stages": [
+      {
+        "status": "confirmed",
+        "label": {
+          "en": "Order Confirmed",
+          "ur": "آرڈر کنفرم کر دیا گیا"
+        },
+        "description": {
+          "en": "Order received and verified by customer service.",
+          "ur": "آرڈر موصول ہو چکا ہے اور کسٹمر کیئر ڈیسک نے اس کی تصدیق کر دی ہے۔"
+        },
+        "isCompleted": true,
+        "timestamp": "2026-05-17 09:00"
+      },
+      {
+        "status": "processing",
+        "label": {
+          "en": "Processing",
+          "ur": "تیاری کا عمل جاری"
+        },
+        "description": {
+          "en": "Preparing the adjustable steel tubes and stabilizers.",
+          "ur": "ہم آپ کی پروڈکٹ کے پائپوں کو فریج کے باقاعدہ سائز کے مطابق ایڈجسٹ کر رہے ہیں۔"
+        },
+        "isCompleted": true,
+        "timestamp": "2026-05-17 12:45"
+      },
+      {
+        "status": "packed",
+        "label": {
+          "en": "Packed & Secure",
+          "ur": "آرڈر پیک کر دیا گیا ہے"
+        },
+        "description": {
+          "en": "Boxed with heavy bubble wrap and lock accessories.",
+          "ur": "کارنر گریپرز اور پائپوں کو مضبوط ڈبے میں ببل ریپ کے ساتھ پیک کر دیا گیا ہے۔"
+        },
+        "isCompleted": true,
+        "timestamp": "2026-05-17 17:30"
+      },
+      {
+        "status": "shipped",
+        "label": {
+          "en": "Shipped (In Transit)",
+          "ur": "روانہ کر دیا گیا (ان ٹرانزٹ)"
+        },
+        "description": {
+          "en": "Dispatched via Leopard Courier.",
+          "ur": "لیپرڈز یا ٹی سی ایس کوریئر کے ذریعے کیش آن ڈیلیوری رسید کے ساتھ روانہ کر دیا گیا ہے۔"
+        },
+        "isCompleted": true,
+        "timestamp": "2026-05-18 10:00"
+      },
+      {
+        "status": "out_for_delivery",
+        "label": {
+          "en": "Out for Delivery",
+          "ur": "ڈیلیوری رائیڈر کے پاس ہے"
+        },
+        "description": {
+          "en": "Rider is heading to your neighborhood.",
+          "ur": "کھپت آپ کے قریبی کوریئر برانچ تک پہنچ چکی ہے اور رائیڈر ڈیلیوری کے لیے نکل چکا ہے۔"
+        },
+        "isCompleted": true,
+        "timestamp": "2026-05-20 11:30"
+      },
+      {
+        "status": "delivered",
+        "label": {
+          "en": "Delivered",
+          "ur": "کسٹمر کو ڈیلیور ہو گیا"
+        },
+        "description": {
+          "en": "Cash on delivery received successfully.",
+          "ur": "پیکج کسٹمر کو دے کر رقم وصول کر لی گئی ہے۔ فریج سٹینڈ پرو منتخب کرنے کا بے حد شکریہ!"
+        },
+        "isCompleted": true,
+        "timestamp": "2026-05-20 14:15"
+      }
+    ]
+  }
+]
